@@ -2,12 +2,12 @@
 // SPDX-FileCopyrightText: Copyright (c) 2020 Rain Open Source Software Ltd
 pragma solidity =0.8.25;
 
-import {IExtrospectV2} from "rain-extrospection-0.1.31/src/interface/IExtrospectV2.sol";
-import {LibExtrospectBytecode} from "rain-extrospection-0.1.31/src/lib/LibExtrospectBytecode.sol";
-import {LibExtrospectMetamorphic} from "rain-extrospection-0.1.31/src/lib/LibExtrospectMetamorphic.sol";
-import {LibExtrospectERC1167Proxy} from "rain-extrospection-0.1.31/src/lib/LibExtrospectERC1167Proxy.sol";
-import {LibExtrospectERC1967BeaconProxy} from "rain-extrospection-0.1.31/src/lib/LibExtrospectERC1967BeaconProxy.sol";
-import {LibExtrospectRegistryBeaconProxy} from "rain-extrospection-0.1.31/src/lib/LibExtrospectRegistryBeaconProxy.sol";
+import {IExtrospectV2} from "rain-extrospection-0.1.33/src/interface/IExtrospectV2.sol";
+import {LibExtrospectBytecode} from "rain-extrospection-0.1.33/src/lib/LibExtrospectBytecode.sol";
+import {LibExtrospectMetamorphic} from "rain-extrospection-0.1.33/src/lib/LibExtrospectMetamorphic.sol";
+import {LibExtrospectERC1167Proxy} from "rain-extrospection-0.1.33/src/lib/LibExtrospectERC1167Proxy.sol";
+import {LibExtrospectERC1967BeaconProxy} from "rain-extrospection-0.1.33/src/lib/LibExtrospectERC1967BeaconProxy.sol";
+import {LibExtrospectRegistryBeaconProxy} from "rain-extrospection-0.1.33/src/lib/LibExtrospectRegistryBeaconProxy.sol";
 
 /// @title Extrospect
 /// @notice Concrete implementation of `IExtrospectV2`. Parameterless

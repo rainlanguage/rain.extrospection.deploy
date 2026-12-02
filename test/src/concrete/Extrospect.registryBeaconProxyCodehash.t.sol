@@ -7,7 +7,7 @@ import {
     LibExtrospectRegistryBeaconProxy,
     REGISTRY_BEACON_PROXY_PREFIX,
     REGISTRY_BEACON_PROXY_SUFFIX
-} from "rain-extrospection-0.1.31/src/lib/LibExtrospectRegistryBeaconProxy.sol";
+} from "rain-extrospection-0.1.33/src/lib/LibExtrospectRegistryBeaconProxy.sol";
 
 contract ExtrospectRegistryBeaconProxyCodehashTest is ExtrospectEquivalence {
     /// Oracle: `LibExtrospectRegistryBeaconProxy.codehash`.
