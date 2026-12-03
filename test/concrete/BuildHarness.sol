@@ -3,7 +3,7 @@
 pragma solidity =0.8.25;
 
 import {Build, GeneratedContract} from "script/Build.sol";
-import {DeployCandidate, DeployDeclaration} from "rain-deploy-0.1.37/src/abstract/RainDeploySuitesBase.sol";
+import {DeployCandidate, DeployDeclaration} from "rain-deploy-0.1.47/src/abstract/RainDeploySuitesBase.sol";
 
 /// @title BuildHarness
 /// @notice An external seam onto the two internal declarations `BuildTest`
@@ -17,7 +17,7 @@ contract BuildHarness is Build {
     /// The generator's list over the deploy declaration, unchecked, so the
     /// tests assert its properties themselves.
     /// @return The generated contracts.
-    function externalGeneratedContracts() external pure returns (GeneratedContract[] memory) {
+    function externalGeneratedContracts() external view returns (GeneratedContract[] memory) {
         return generatedContracts(declaration());
     }
 
@@ -32,7 +32,7 @@ contract BuildHarness is Build {
     /// The deploy declaration's list, through the same guarded reader every
     /// other consumer of the declaration uses.
     /// @return The declared candidates.
-    function externalCandidateSuites() external pure returns (DeployCandidate[] memory) {
+    function externalCandidateSuites() external view returns (DeployCandidate[] memory) {
         return checkedCandidateSuites(declaration());
     }
 }

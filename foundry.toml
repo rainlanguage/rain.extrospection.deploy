@@ -71,9 +71,9 @@ no_match_contract = "ExtrospectConstantsTest|ExtrospectDeploySnapshotTest"
 # (`forge-std-1.17.0/src/Test.sol` and friends): one version per package, so
 # this cannot move until both of those do.
 forge-std = "1.17.0"
-"rain-extrospection" = "0.1.31"
+"rain-extrospection" = "0.1.33"
 "rain-solmem" = "0.1.28"
-"rain-deploy" = "0.1.37"
+"rain-deploy" = "0.1.47"
 # Held at the version `rain-deploy` imports by path
 # (`@openzeppelin-contracts-5.7.0/`).
 "@openzeppelin-contracts" = "5.7.0"
@@ -102,6 +102,7 @@ flare = "${FLARE_RPC_URL}"
 hyperevm = "${HYPEREVM_RPC_URL}"
 polygon = "${POLYGON_RPC_URL}"
 robinhood = "${ROBINHOOD_RPC_URL}"
+zerog = "${ZEROG_RPC_URL}"
 # rain-deploy:generated:rpc_endpoints:end
 
 # `rainix-manual-sol-artifacts` passes `--verify` by default and exports exactly
@@ -118,4 +119,5 @@ flare = { key = "${CI_DEPLOY_FLARE_ETHERSCAN_API_KEY}", chain = 14 }
 hyperevm = { key = "${CI_DEPLOY_HYPEREVM_ETHERSCAN_API_KEY}", chain = 999 }
 polygon = { key = "${CI_DEPLOY_POLYGON_ETHERSCAN_API_KEY}", chain = 137 }
 robinhood = { key = "${CI_DEPLOY_ROBINHOOD_ETHERSCAN_API_KEY}", chain = 4663, url = "https://robinhoodchain.blockscout.com/api" }
+zerog = { key = "${CI_DEPLOY_ZEROG_ETHERSCAN_API_KEY}", chain = 16661, url = "https://chainscan.0g.ai/open/api" }
 # rain-deploy:generated:etherscan:end
